@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Wholesale Goods Dealers</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header>
+        <h1>Admin Dashboard</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">Manage Products</a>
+            <a href="#">Orders</a>
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <section class="admin-panel">
+        <h2>Upload New Product</h2>
+        <form id="productForm">
+            <input type="text" id="productName" placeholder="Product Name" required>
+            <input type="number" id="productPrice" placeholder="Price" required>
+            <input type="file" id="productImage" required>
+            <button type="submit">Upload</button>
+        </form>
+
+        
+    </section>
+
+    <script src="admin.js"></script>
+</body>
+</html>

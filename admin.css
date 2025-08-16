@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #eef1f5;
+}
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+.admin-panel {
+    padding: 20px;
+}
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+form input, form button {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+form button {
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+form button:hover {
+    background: #3d8b40;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+ul li {
+    background: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+}
